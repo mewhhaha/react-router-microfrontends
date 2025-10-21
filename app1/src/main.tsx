@@ -22,9 +22,8 @@ export default function Root() {
       return;
     }
 
-    if (document.head.contains(style)) {
-      document.head.append(style);
-    }
+    document.head.append(style);
+
     return () => {
       style.remove();
     };
